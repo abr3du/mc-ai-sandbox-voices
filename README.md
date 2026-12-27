@@ -1,14 +1,16 @@
-# MC AI Sandbox German Voices (F5-TTS German Zero-Shot Cloning)
+# MC AI Sandbox German Voices (v4 — Local Zero-Shot Cloning)
 
-Local German zero-shot voice cloning pipeline for the **MC AI Sandbox** Minecraft 26.4.1 3D positional voice resource pack, featuring expressive **Kiezdeutsch / Fack ju Göhte**-style character voices instead of generic TTS.
+Local German zero-shot voice cloning pipeline for the **MC AI Sandbox** Minecraft 26.4.1 3D positional voice resource pack, tuned for grounded, close-mic Kiezdeutsch / podcast-style voices instead of generic TTS or theatrical cartoon acting.
 
 ## Architecture
 
-1. **Kiezdeutsch Character Reference Voices (`refs/`)**
-   - 6 distinct schoolyard personas (`chantal_f`, `zeki_m`, `ayla_f`, `mert_m`, `lehrerin_f`, `direktor_m`) defined in [`config/personas.json`](config/personas.json).
-   - Generated locally on Apple Silicon via `Qwen3-TTS-12Hz-1.7B-VoiceDesign-8bit` (`mlx-audio`), or drop in your own 6–12 second `.wav` + `.txt` reference clips in `refs/` to clone any voice!
-2. **Zero-Shot German Voice Cloning (`scripts/generate_voices.py`)**
-   - Uses [`aihpi/F5-TTS-German`](https://huggingface.co/aihpi/F5-TTS-German) (`F5TTS_Base/model_420000.safetensors`, trained on Emilia_DE + Common Voice) via `f5-tts` on local GPU (`mps` / `cuda` / `cpu`), with optional `--model hvoss` (`hvoss-techfak/F5-TTS-German`).
+1. **Reference Voices (`refs_local/` & `refs/`)**
+   - Resolution order per persona: `refs_local/<persona>.wav + .txt` (gitignored local recordings / YouTube excerpts) first, then `refs/<persona>.wav + .txt` (committed synthetic references).
+   - **Male Kiezdeutsch personas (`modouzi_m`, `nizar_m`, `shayan_m`):** Extracted locally into gitignored `refs_local/` from a German podcast episode via [`scripts/extract_youtube_refs.py`](scripts/extract_youtube_refs.py) (third-party YouTube audio is never committed to this public repo).
+   - **Female close-mic personas (`chantal_f`, `ayla_f`, `lehrerin_f`):** Committed in `refs/`, generated locally on Apple Silicon via `mlx-community/Qwen3-TTS-12Hz-1.7B-VoiceDesign-8bit` using calm, natural studio-podcast prompts.
+2. **Zero-Shot Voice Cloning (`scripts/generate_voices.py`)**
+   - Default engine: **`qwen3-base`** (`mlx-community/Qwen3-TTS-12Hz-1.7B-Base-8bit` on Apple Silicon MLX) — selected after A/B listening tests against `f5-aihpi` and `f5-hvoss` for best word fidelity, close-mic warmth, and natural Kiezdeutsch prosody.
+   - Alternative F5-TTS German engines also supported: `--engine f5-aihpi` (`aihpi/F5-TTS-German`) and `--engine f5-hvoss` (`hvoss-techfak/F5-TTS-German`).
    - Synthesizes all 52 lines in [`config/lines.json`](config/lines.json) into 24 kHz mono OGG Vorbis clips under `assets/mc_ai_sandbox/sounds/chaos/`.
 3. **Minecraft Resource Pack Builder (`scripts/build_pack.py`)**
    - Generates `pack.mcmeta` (`min_format: 104`, `max_format: 104`), `assets/mc_ai_sandbox/sounds.json` (3D positional attenuation distance 36), and packages `dist/chaos-voice-pack.zip` with SHA1/SHA256 checksums.
@@ -21,23 +23,22 @@ Requires [`uv`](https://docs.astral.sh/uv/) (Python 3.12 and a bundled `ffmpeg` 
 # 1. Install dependencies
 uv sync --python 3.12
 
-# 2. (Optional) Regenerate Kiezdeutsch reference voices in refs/ via Qwen3-TTS MLX
-uv run python scripts/generate_refs.py --overwrite
+# 2. Extract your local Kiezdeutsch reference clips into refs_local/ (gitignored)
+uv run python scripts/extract_youtube_refs.py download "https://www.youtube.com/watch?v=ABuowzxhezc" --section 00:03:00-00:09:00
+uv run python scripts/extract_youtube_refs.py slice --src .cache/youtube_ABuowzxhezc.wav --start 165.40 --end 171.55 --name modouzi_m --text "Man hat vor nichts Angst, aber wiederum hat man Angst, dass man wieder da landet, weißte meine? Und so ist halt diese Paranoia, was Höhenflüge betrifft oder was so Sachen."
+uv run python scripts/extract_youtube_refs.py slice --src .cache/youtube_ABuowzxhezc.wav --start 299.90 --end 306.72 --name shayan_m --text "Bruder, er war ja damals schon, Bruder, eine Erscheinung. Das ist nicht jetzt, guck mal, er sieht sehr, sehr stylisch aus, er sieht aus wie ein Star."
+uv run python scripts/extract_youtube_refs.py slice --src .cache/youtube_ABuowzxhezc.wav --start 360.34 --end 364.80 --name nizar_m --text "Und noch weitere Gäste, die wir euch doch nicht nennen aus marketingtechnischen Gründen."
 
-# 3. Clone all 52 voice clips locally with F5-TTS German
-uv run python scripts/generate_voices.py --overwrite
+# 3. (Optional) Regenerate calm close-mic female references in refs/
+uv run python scripts/generate_refs.py --only chantal_f ayla_f lehrerin_f --overwrite
 
-#    Or regenerate specific lines / switch German checkpoint:
-uv run python scripts/generate_voices.py --only ex_0_a ex_0_b --overwrite
-uv run python scripts/generate_voices.py --model hvoss --overwrite
+# 4. Clone all 52 voice clips locally with Qwen3-TTS Base MLX (or --engine f5-aihpi / f5-hvoss)
+uv run python scripts/generate_voices.py --engine qwen3-base --overwrite
 
-# 4. Package the Minecraft 26.4.1 resource pack zip + SHA1
-uv run python scripts/build_pack.py --version v3
+# 5. Package the Minecraft 26.4.1 resource pack zip + SHA1
+uv run python scripts/build_pack.py --version v4
 ```
 
 ## Customizing Voices
 
-To clone your own voice (or any custom Kiezdeutsch speaker):
-1. Replace `refs/<persona>.wav` with a clean 6–12 second mono recording.
-2. Put the exact German transcript in `refs/<persona>.txt`.
-3. Re-run `uv run python scripts/generate_voices.py --overwrite && uv run python scripts/build_pack.py`.
+Drop any clean 5–10 second mono `.wav` + exact verbatim `.txt` transcript into `refs_local/<persona>.wav` / `.txt` (it overrides `refs/` automatically), then re-run `uv run python scripts/generate_voices.py --overwrite && uv run python scripts/build_pack.py --version v4`.

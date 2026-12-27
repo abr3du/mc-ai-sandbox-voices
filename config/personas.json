@@ -1,32 +1,29 @@
 {
   "chantal_f": {
-    "description": "Loud, cheeky Berlin-Kiez teen girl (Fack ju Göhte Chantal energy)",
-    "instruct": "Loud, cheeky young German teenage girl from Berlin-Neukölln with strong Kiezdeutsch street slang attitude, high expressive energy, sassy bratty tone, fast punchy delivery with dramatic upward inflections and attitude, talking on a schoolyard",
-    "ref_text": "Ey Digga, heul mal leise, ich schwör! Was guckst du so dumm, Bruder? Ich bin komplett genervt, voll cringe hier auf dem Pausenhof!"
-  },
-  "zeki_m": {
-    "description": "Brash, street-smart Berlin-Kiez bro (Fack ju Göhte Zeki Müller energy)",
-    "instruct": "Brash, energetic young German man in his mid-20s with raw Berlin Kiezdeutsch street slang swagger, slightly raspy confident chest voice, fast punchy rhythmic cadence, loud cheeky attitude, zero formal announcer tone",
-    "ref_text": "Ey Digga, checkste nix oder was?! Chill mal deine Basis, ich schwör auf alles! Bruder muss los, mach hier keinen Stress auf dem Pausenhof!"
+    "description": "Natural, relaxed Berlin-Kiez young woman on a close-mic podcast (no shouting)",
+    "instruct": "Calm, authentic young German woman in her early 20s speaking casually into a close-up studio podcast microphone with warm low-mid voice and subtle Berlin Kiezdeutsch street cadence, relaxed dry sarcastic tone, completely natural conversational delivery, zero shouting, zero theatrical exaggeration, soft intimate studio acoustics",
+    "ref_text": "Ey ganz ehrlich, manchmal denk ich mir einfach, was geht eigentlich ab bei den Leuten. Ich chill hier entspannt und alle machen direkt wieder Stress wegen nichts."
   },
   "ayla_f": {
-    "description": "Feisty, sarcastic Berlin-Kiez street girl",
-    "instruct": "Feisty, sarcastic young German woman in her early 20s speaking casual Berlin Kiezdeutsch slang, cool slightly husky street-smart voice, sharp punchy delivery with eye-rolling attitude and lively urban prosody",
-    "ref_text": "Alter, das ist komplett lost! Gönn dir mal ein bisschen Ruhe, Keule. Ohne Chaos läuft hier eh gar nichts, ich schwör dir!"
-  },
-  "mert_m": {
-    "description": "Hyped, chaotic Kiezdeutsch teen bro",
-    "instruct": "Loud, hyped-up young German teenage boy from Berlin with energetic Kiezdeutsch street slang cadence, fast animated delivery, cocky excited tone, exaggerated urban emphasis and playful street energy",
-    "ref_text": "Sheesh, Ehrenmann! Voll wild hier, Digga! Mach kein Auge, ich hab das alles im Griff, safe ein Prank, läuft bei mir!"
+    "description": "Laid-back, slightly husky German woman on a close-mic studio podcast",
+    "instruct": "Grounded, natural German woman in her mid-20s talking closely into a warm studio condenser microphone like a casual Berlin podcast host, slightly husky low-pitched alto voice, dry humor, effortless everyday speech rhythm, no shouting, no acting, authentic conversational German",
+    "ref_text": "Ja voll, ich mein, ohne ein bisschen Chaos wär das Ganze ja auch irgendwie langweilig. Man nimmt das einfach locker und gut ist, weißt du."
   },
   "lehrerin_f": {
-    "description": "Exasperated German schoolteacher (Frau Schnabelstedt energy)",
-    "instruct": "Exasperated, slightly frantic German female school teacher in her 30s trying to keep order on a chaotic schoolyard, sharp articulate voice with rising stress and dramatic pedagogical indignation",
-    "ref_text": "Jetzt reicht es aber! Ruhe auf dem Pausenhof, alle hinsetzen! Heute lernen wir endlich Respekt und Teamarbeit, sonst gibt es Nachsitzen!"
+    "description": "Dry, grounded German woman in her 30s speaking calmly on a close-mic podcast",
+    "instruct": "Natural, composed German woman in her mid-30s speaking into a close-up studio podcast microphone, clear warm conversational voice, slightly tired dry humor, steady relaxed pacing, no shouting, no exaggerated announcer voice, authentic everyday German",
+    "ref_text": "Leute, ganz im Ernst, irgendwann muss hier auch mal ein bisschen Ordnung rein. Wir können das ja in Ruhe klären, bevor das wieder komplett eskaliert."
   },
-  "direktor_m": {
-    "description": "Fed-up booming German school principal / supervisor",
-    "instruct": "Exasperated, booming German male school principal in his late 40s making an urgent schoolyard announcement, authoritative gravelly voice full of fed-up annoyance and strict energy",
-    "ref_text": "Achtung, eine Durchsage! Wer von euch Vollpfosten hat schon wieder den Chemieraum vernebelt? Das gibt sofort Elternsprechtag und Nachsitzen!"
+  "modouzi_m": {
+    "description": "Real Kiezdeutsch male podcast speaker (extracted locally to refs_local/ from YouTube ABuowzxhezc)",
+    "source": "https://www.youtube.com/watch?v=ABuowzxhezc"
+  },
+  "nizar_m": {
+    "description": "Real Kiezdeutsch male podcast speaker (extracted locally to refs_local/ from YouTube ABuowzxhezc)",
+    "source": "https://www.youtube.com/watch?v=ABuowzxhezc"
+  },
+  "shayan_m": {
+    "description": "Real Kiezdeutsch male podcast speaker (extracted locally to refs_local/ from YouTube ABuowzxhezc)",
+    "source": "https://www.youtube.com/watch?v=ABuowzxhezc"
   }
 }

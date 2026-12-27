@@ -35,7 +35,7 @@ def main() -> int:
 
     pack_mcmeta = {
         "pack": {
-            "description": f"Chaos Village Deutsche 3D-Stimmen {args.version} (F5-TTS German Kiezdeutsch, MC 26.4.1)",
+            "description": f"Chaos Village Deutsche 3D-Stimmen {args.version} (Kiezdeutsch Podcast Cloning, MC 26.4.1)",
             "min_format": 104,
             "max_format": 104,
         }
