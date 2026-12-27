@@ -1,0 +1,262 @@
+{
+  "weiche_f": {
+    "persona": "chantal_f",
+    "text": "Weiche von mir! Bruder muss los, geh aus dem Weg!",
+    "speed": 1.05
+  },
+  "weiche_m": {
+    "persona": "zeki_m",
+    "text": "Weiche von mir! Bock auf Stress? Platz da!",
+    "speed": 1.05
+  },
+  "kalb_f": {
+    "persona": "chantal_f",
+    "text": "Du bist ein Kalb! Oh mein Gott, komplett lost!",
+    "speed": 1.05
+  },
+  "kalb_m": {
+    "persona": "zeki_m",
+    "text": "Du bist ein Kalb, alter Vollpfosten!",
+    "speed": 1.05
+  },
+  "kack_f": {
+    "persona": "chantal_f",
+    "text": "Kack schneller, die Pausenglocke brennt schon!",
+    "speed": 1.08
+  },
+  "kack_m": {
+    "persona": "zeki_m",
+    "text": "Kack schneller, Digga! Keine Zeit für Schneckentempo!",
+    "speed": 1.08
+  },
+  "chemie_f": {
+    "persona": "ayla_f",
+    "text": "Achtung! Mein Chemiezeug fliegt gleich hoch!",
+    "speed": 1.05
+  },
+  "chemie_m": {
+    "persona": "mert_m",
+    "text": "Digga, das war das falsche Reagenzglas!",
+    "speed": 1.05
+  },
+  "blitz_f": {
+    "persona": "chantal_f",
+    "text": "Heul leise! Gratisblitz für dich!",
+    "speed": 1.05
+  },
+  "blitz_m": {
+    "persona": "zeki_m",
+    "text": "Checkste nix?! Wach auf, das gibt Nachsitzen!",
+    "speed": 1.05
+  },
+  "mob_f": {
+    "persona": "ayla_f",
+    "text": "Hilfe! Der Hausaufgaben-Silberfisch ist ausgebüxt!",
+    "speed": 1.05
+  },
+  "mob_m": {
+    "persona": "mert_m",
+    "text": "Fangt den Schleim! Alles wegen dem Spickzettel!",
+    "speed": 1.08
+  },
+  "kiosk_f": {
+    "persona": "ayla_f",
+    "text": "Gönn dir ein Pausenbrot! Drei Emeralds, Ehrenpreis!",
+    "speed": 1.03
+  },
+  "kiosk_m": {
+    "persona": "mert_m",
+    "text": "Ehrenmann! Hier, Kiosk-Ware, frisch vom Hof!",
+    "speed": 1.05
+  },
+  "disco_f": {
+    "persona": "chantal_f",
+    "text": "Ich sage Pausenhofparty! Ab in die Luft mit dir!",
+    "speed": 1.08
+  },
+  "disco_m": {
+    "persona": "mert_m",
+    "text": "Weib! Schwerkraft aus, Bühne frei!",
+    "speed": 1.05
+  },
+  "ex_0_a": {
+    "persona": "chantal_f",
+    "text": "Heul leise, Alter! Wer hat mein Pausenbrot in Lava geworfen?!",
+    "speed": 1.05
+  },
+  "ex_0_b": {
+    "persona": "zeki_m",
+    "text": "Digga, das war mein Chemie-Experiment, ich schwör!",
+    "speed": 1.05
+  },
+  "ex_1_a": {
+    "persona": "zeki_m",
+    "text": "Schnauze, Chantal! Alle hinsetzen, sonst gibt's Nachsitzen bis zur zwölften Stunde!",
+    "speed": 1.05
+  },
+  "ex_1_b": {
+    "persona": "mert_m",
+    "text": "Wild, Herr Müller! Ich hab doch eh keinen Stuhl!",
+    "speed": 1.05
+  },
+  "ex_2_a": {
+    "persona": "lehrerin_f",
+    "text": "Heute lernen wir Respekt und Teamarbeit auf dem Pausenhof!",
+    "speed": 1.0
+  },
+  "ex_2_b": {
+    "persona": "mert_m",
+    "text": "Krintsch, Frau Schnabelstedt! Das Pädagogengelaber zahlt mir keine Emeralds!",
+    "speed": 1.05
+  },
+  "ex_3_a": {
+    "persona": "lehrerin_f",
+    "text": "Die Wahrscheinlichkeit für diesen Blitz lag bei exakt null Komma vier Prozent!",
+    "speed": 1.0
+  },
+  "ex_3_b": {
+    "persona": "mert_m",
+    "text": "Lauch, nerv nicht! Die Wolke hat wenigstens Weib!",
+    "speed": 1.05
+  },
+  "ex_4_a": {
+    "persona": "direktor_m",
+    "text": "Warum raucht schon wieder der Chemieraum?! Das gibt Elternsprechtag!",
+    "speed": 1.0
+  },
+  "ex_4_b": {
+    "persona": "mert_m",
+    "text": "Chill mal, Herr Direktor! Das ist reine Luftfeuchtigkeit!",
+    "speed": 1.05
+  },
+  "ex_5_a": {
+    "persona": "ayla_f",
+    "text": "Wer hat den Silberfisch in die Aula geschmuggelt?!",
+    "speed": 1.05
+  },
+  "ex_5_b": {
+    "persona": "mert_m",
+    "text": "Bruder, der wollte nur meinen Spickzettel für die Klassenarbeit!",
+    "speed": 1.05
+  },
+  "ex_6_a": {
+    "persona": "chantal_f",
+    "text": "Mein Leben ist ruiniert! Jemand hat meine Tür schief gebaut!",
+    "speed": 1.05
+  },
+  "ex_6_b": {
+    "persona": "zeki_m",
+    "text": "Checkste nix?! Das ist kein Bug, das ist Architektur!",
+    "speed": 1.05
+  },
+  "ex_7_a": {
+    "persona": "ayla_f",
+    "text": "Ein Keks kostet drei Emeralds. Gönn dir, oder bleib hungrig!",
+    "speed": 1.03
+  },
+  "ex_7_b": {
+    "persona": "mert_m",
+    "text": "Mach kein Auge, Ehrenfrau! Ich hab grad fünfzig Liegestütze gedrückt!",
+    "speed": 1.05
+  },
+  "ex_8_a": {
+    "persona": "direktor_m",
+    "text": "Wer von euch Vollpfosten hat die Pausenglocke gesprengt?!",
+    "speed": 1.0
+  },
+  "ex_8_b": {
+    "persona": "zeki_m",
+    "text": "Bruder muss los! Ich dachte, das gibt Hitzefrei!",
+    "speed": 1.05
+  },
+  "ex_9_a": {
+    "persona": "mert_m",
+    "text": "Herr Müller, zählt Minecraft als mündliche Note gegen Sitzenbleiben?",
+    "speed": 1.05
+  },
+  "ex_9_b": {
+    "persona": "zeki_m",
+    "text": "Nur wenn du endlich aufhörst, auf dem Dach zu flexen!",
+    "speed": 1.03
+  },
+  "ex_10_a": {
+    "persona": "ayla_f",
+    "text": "Keine Panik, der Schleim ist nur leicht mutiert!",
+    "speed": 1.03
+  },
+  "ex_10_b": {
+    "persona": "mert_m",
+    "text": "Sheesh, der verfolgt mich schon seit der Doppelstunde Mathe!",
+    "speed": 1.05
+  },
+  "ex_11_a": {
+    "persona": "chantal_f",
+    "text": "Ich glaub, der Server ist lost! Ich bin grad drei Meter geflogen!",
+    "speed": 1.05
+  },
+  "ex_11_b": {
+    "persona": "mert_m",
+    "text": "Safe ein Schwerkraft-Prank, Klassiker!",
+    "speed": 1.05
+  },
+  "ex_12_a": {
+    "persona": "lehrerin_f",
+    "text": "Keiner geht heim, bevor hier die Blumen gerade stehen!",
+    "speed": 1.0
+  },
+  "ex_12_b": {
+    "persona": "ayla_f",
+    "text": "Ohne Chaos keine Kunst, Keule! Läuft bei dir!",
+    "speed": 1.05
+  },
+  "react_f_0": {
+    "persona": "chantal_f",
+    "text": "Heul leise! Was guckst du so?",
+    "speed": 1.05
+  },
+  "react_f_1": {
+    "persona": "chantal_f",
+    "text": "Null Bock heute! Frag jemand anderen!",
+    "speed": 1.05
+  },
+  "react_f_2": {
+    "persona": "chantal_f",
+    "text": "Ich schwör, noch ein Klick und es gibt Stress!",
+    "speed": 1.08
+  },
+  "react_m_0": {
+    "persona": "zeki_m",
+    "text": "Ey, was laberst du? Checkste nix?!",
+    "speed": 1.05
+  },
+  "react_m_1": {
+    "persona": "direktor_m",
+    "text": "Ruhe auf dem Pausenhof, sonst gibt's Nachsitzen!",
+    "speed": 1.0
+  },
+  "react_m_2": {
+    "persona": "zeki_m",
+    "text": "Bruder muss los! Mach kein Auge!",
+    "speed": 1.08
+  },
+  "escalate_0": {
+    "persona": "direktor_m",
+    "text": "Achtung, Durchsage! Der Chaos-Konflikt auf dem Pausenhof eskaliert!",
+    "speed": 1.0
+  },
+  "escalate_1": {
+    "persona": "direktor_m",
+    "text": "Alarm! Neue Eskalationsstufe an der Gesamtschule!",
+    "speed": 1.0
+  },
+  "build_0": {
+    "persona": "direktor_m",
+    "text": "Achtung! Rund um das Chaos Village entsteht mein neues Bauwerk!",
+    "speed": 1.0
+  },
+  "supervisor_0": {
+    "persona": "direktor_m",
+    "text": "Achtung, eine Durchsage vom Schulsupervisor!",
+    "speed": 1.0
+  }
+}

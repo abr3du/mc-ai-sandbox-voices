@@ -1,0 +1,19 @@
+[project]
+name = "mc-ai-sandbox-voices"
+version = "0.3.0"
+description = "Local German zero-shot voice cloning (F5-TTS German) for MC AI Sandbox Kiezdeutsch / Fack ju Göhte voice pack"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "f5-tts",
+    "huggingface-hub",
+    "imageio-ffmpeg",
+    "mlx-audio",
+    "numpy",
+    "safetensors",
+    "scipy",
+    "soundfile",
+]
+
+[tool.uv]
+package = false

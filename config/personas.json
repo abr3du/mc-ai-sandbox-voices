@@ -1,0 +1,32 @@
+{
+  "chantal_f": {
+    "description": "Loud, cheeky Berlin-Kiez teen girl (Fack ju Göhte Chantal energy)",
+    "instruct": "Loud, cheeky young German teenage girl from Berlin-Neukölln with strong Kiezdeutsch street slang attitude, high expressive energy, sassy bratty tone, fast punchy delivery with dramatic upward inflections and attitude, talking on a schoolyard",
+    "ref_text": "Ey Digga, heul mal leise, ich schwör! Was guckst du so dumm, Bruder? Ich bin komplett genervt, voll cringe hier auf dem Pausenhof!"
+  },
+  "zeki_m": {
+    "description": "Brash, street-smart Berlin-Kiez bro (Fack ju Göhte Zeki Müller energy)",
+    "instruct": "Brash, energetic young German man in his mid-20s with raw Berlin Kiezdeutsch street slang swagger, slightly raspy confident chest voice, fast punchy rhythmic cadence, loud cheeky attitude, zero formal announcer tone",
+    "ref_text": "Ey Digga, checkste nix oder was?! Chill mal deine Basis, ich schwör auf alles! Bruder muss los, mach hier keinen Stress auf dem Pausenhof!"
+  },
+  "ayla_f": {
+    "description": "Feisty, sarcastic Berlin-Kiez street girl",
+    "instruct": "Feisty, sarcastic young German woman in her early 20s speaking casual Berlin Kiezdeutsch slang, cool slightly husky street-smart voice, sharp punchy delivery with eye-rolling attitude and lively urban prosody",
+    "ref_text": "Alter, das ist komplett lost! Gönn dir mal ein bisschen Ruhe, Keule. Ohne Chaos läuft hier eh gar nichts, ich schwör dir!"
+  },
+  "mert_m": {
+    "description": "Hyped, chaotic Kiezdeutsch teen bro",
+    "instruct": "Loud, hyped-up young German teenage boy from Berlin with energetic Kiezdeutsch street slang cadence, fast animated delivery, cocky excited tone, exaggerated urban emphasis and playful street energy",
+    "ref_text": "Sheesh, Ehrenmann! Voll wild hier, Digga! Mach kein Auge, ich hab das alles im Griff, safe ein Prank, läuft bei mir!"
+  },
+  "lehrerin_f": {
+    "description": "Exasperated German schoolteacher (Frau Schnabelstedt energy)",
+    "instruct": "Exasperated, slightly frantic German female school teacher in her 30s trying to keep order on a chaotic schoolyard, sharp articulate voice with rising stress and dramatic pedagogical indignation",
+    "ref_text": "Jetzt reicht es aber! Ruhe auf dem Pausenhof, alle hinsetzen! Heute lernen wir endlich Respekt und Teamarbeit, sonst gibt es Nachsitzen!"
+  },
+  "direktor_m": {
+    "description": "Fed-up booming German school principal / supervisor",
+    "instruct": "Exasperated, booming German male school principal in his late 40s making an urgent schoolyard announcement, authoritative gravelly voice full of fed-up annoyance and strict energy",
+    "ref_text": "Achtung, eine Durchsage! Wer von euch Vollpfosten hat schon wieder den Chemieraum vernebelt? Das gibt sofort Elternsprechtag und Nachsitzen!"
+  }
+}

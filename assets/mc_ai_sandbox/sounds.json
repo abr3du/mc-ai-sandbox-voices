@@ -1,0 +1,418 @@
+{
+  "chaos.weiche_f": {
+    "sounds": [
+      {
+        "name": "mc_ai_sandbox:chaos/weiche_f",
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "chaos.weiche_m": {
+    "sounds": [
+      {
+        "name": "mc_ai_sandbox:chaos/weiche_m",
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "chaos.kalb_f": {
+    "sounds": [
+      {
+        "name": "mc_ai_sandbox:chaos/kalb_f",
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "chaos.kalb_m": {
+    "sounds": [
+      {
+        "name": "mc_ai_sandbox:chaos/kalb_m",
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "chaos.kack_f": {
+    "sounds": [
+      {
+        "name": "mc_ai_sandbox:chaos/kack_f",
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "chaos.kack_m": {
+    "sounds": [
+      {
+        "name": "mc_ai_sandbox:chaos/kack_m",
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "chaos.chemie_f": {
+    "sounds": [
+      {
+        "name": "mc_ai_sandbox:chaos/chemie_f",
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "chaos.chemie_m": {
+    "sounds": [
+      {
+        "name": "mc_ai_sandbox:chaos/chemie_m",
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "chaos.blitz_f": {
+    "sounds": [
+      {
+        "name": "mc_ai_sandbox:chaos/blitz_f",
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "chaos.blitz_m": {
+    "sounds": [
+      {
+        "name": "mc_ai_sandbox:chaos/blitz_m",
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "chaos.mob_f": {
+    "sounds": [
+      {
+        "name": "mc_ai_sandbox:chaos/mob_f",
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "chaos.mob_m": {
+    "sounds": [
+      {
+        "name": "mc_ai_sandbox:chaos/mob_m",
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "chaos.kiosk_f": {
+    "sounds": [
+      {
+        "name": "mc_ai_sandbox:chaos/kiosk_f",
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "chaos.kiosk_m": {
+    "sounds": [
+      {
+        "name": "mc_ai_sandbox:chaos/kiosk_m",
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "chaos.disco_f": {
+    "sounds": [
+      {
+        "name": "mc_ai_sandbox:chaos/disco_f",
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "chaos.disco_m": {
+    "sounds": [
+      {
+        "name": "mc_ai_sandbox:chaos/disco_m",
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "chaos.ex_0_a": {
+    "sounds": [
+      {
+        "name": "mc_ai_sandbox:chaos/ex_0_a",
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "chaos.ex_0_b": {
+    "sounds": [
+      {
+        "name": "mc_ai_sandbox:chaos/ex_0_b",
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "chaos.ex_1_a": {
+    "sounds": [
+      {
+        "name": "mc_ai_sandbox:chaos/ex_1_a",
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "chaos.ex_1_b": {
+    "sounds": [
+      {
+        "name": "mc_ai_sandbox:chaos/ex_1_b",
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "chaos.ex_2_a": {
+    "sounds": [
+      {
+        "name": "mc_ai_sandbox:chaos/ex_2_a",
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "chaos.ex_2_b": {
+    "sounds": [
+      {
+        "name": "mc_ai_sandbox:chaos/ex_2_b",
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "chaos.ex_3_a": {
+    "sounds": [
+      {
+        "name": "mc_ai_sandbox:chaos/ex_3_a",
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "chaos.ex_3_b": {
+    "sounds": [
+      {
+        "name": "mc_ai_sandbox:chaos/ex_3_b",
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "chaos.ex_4_a": {
+    "sounds": [
+      {
+        "name": "mc_ai_sandbox:chaos/ex_4_a",
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "chaos.ex_4_b": {
+    "sounds": [
+      {
+        "name": "mc_ai_sandbox:chaos/ex_4_b",
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "chaos.ex_5_a": {
+    "sounds": [
+      {
+        "name": "mc_ai_sandbox:chaos/ex_5_a",
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "chaos.ex_5_b": {
+    "sounds": [
+      {
+        "name": "mc_ai_sandbox:chaos/ex_5_b",
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "chaos.ex_6_a": {
+    "sounds": [
+      {
+        "name": "mc_ai_sandbox:chaos/ex_6_a",
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "chaos.ex_6_b": {
+    "sounds": [
+      {
+        "name": "mc_ai_sandbox:chaos/ex_6_b",
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "chaos.ex_7_a": {
+    "sounds": [
+      {
+        "name": "mc_ai_sandbox:chaos/ex_7_a",
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "chaos.ex_7_b": {
+    "sounds": [
+      {
+        "name": "mc_ai_sandbox:chaos/ex_7_b",
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "chaos.ex_8_a": {
+    "sounds": [
+      {
+        "name": "mc_ai_sandbox:chaos/ex_8_a",
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "chaos.ex_8_b": {
+    "sounds": [
+      {
+        "name": "mc_ai_sandbox:chaos/ex_8_b",
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "chaos.ex_9_a": {
+    "sounds": [
+      {
+        "name": "mc_ai_sandbox:chaos/ex_9_a",
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "chaos.ex_9_b": {
+    "sounds": [
+      {
+        "name": "mc_ai_sandbox:chaos/ex_9_b",
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "chaos.ex_10_a": {
+    "sounds": [
+      {
+        "name": "mc_ai_sandbox:chaos/ex_10_a",
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "chaos.ex_10_b": {
+    "sounds": [
+      {
+        "name": "mc_ai_sandbox:chaos/ex_10_b",
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "chaos.ex_11_a": {
+    "sounds": [
+      {
+        "name": "mc_ai_sandbox:chaos/ex_11_a",
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "chaos.ex_11_b": {
+    "sounds": [
+      {
+        "name": "mc_ai_sandbox:chaos/ex_11_b",
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "chaos.ex_12_a": {
+    "sounds": [
+      {
+        "name": "mc_ai_sandbox:chaos/ex_12_a",
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "chaos.ex_12_b": {
+    "sounds": [
+      {
+        "name": "mc_ai_sandbox:chaos/ex_12_b",
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "chaos.react_f_0": {
+    "sounds": [
+      {
+        "name": "mc_ai_sandbox:chaos/react_f_0",
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "chaos.react_f_1": {
+    "sounds": [
+      {
+        "name": "mc_ai_sandbox:chaos/react_f_1",
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "chaos.react_f_2": {
+    "sounds": [
+      {
+        "name": "mc_ai_sandbox:chaos/react_f_2",
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "chaos.react_m_0": {
+    "sounds": [
+      {
+        "name": "mc_ai_sandbox:chaos/react_m_0",
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "chaos.react_m_1": {
+    "sounds": [
+      {
+        "name": "mc_ai_sandbox:chaos/react_m_1",
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "chaos.react_m_2": {
+    "sounds": [
+      {
+        "name": "mc_ai_sandbox:chaos/react_m_2",
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "chaos.escalate_0": {
+    "sounds": [
+      {
+        "name": "mc_ai_sandbox:chaos/escalate_0",
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "chaos.escalate_1": {
+    "sounds": [
+      {
+        "name": "mc_ai_sandbox:chaos/escalate_1",
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "chaos.build_0": {
+    "sounds": [
+      {
+        "name": "mc_ai_sandbox:chaos/build_0",
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "chaos.supervisor_0": {
+    "sounds": [
+      {
+        "name": "mc_ai_sandbox:chaos/supervisor_0",
+        "attenuation_distance": 36
+      }
+    ]
+  }
+}
