@@ -1,18 +1,23 @@
 [project]
 name = "mc-ai-sandbox-voices"
-version = "0.3.0"
-description = "Local German zero-shot voice cloning (F5-TTS German) for MC AI Sandbox Kiezdeutsch / Fack ju Göhte voice pack"
+version = "0.4.0"
+description = "Local multilingual German youth voice cloning (F5-TTS German & Chatterbox Multilingual) for MC AI Sandbox 2026 voice pack"
 readme = "README.md"
 requires-python = ">=3.12,<3.13"
 dependencies = [
     "f5-tts",
     "huggingface-hub",
     "imageio-ffmpeg",
-    "mlx-audio",
+    "mlx-audio; sys_platform == 'darwin' and platform_machine == 'arm64'",
     "numpy",
     "safetensors",
     "scipy",
     "soundfile",
+]
+
+[project.optional-dependencies]
+chatterbox = [
+    "chatterbox-tts",
 ]
 
 [tool.uv]

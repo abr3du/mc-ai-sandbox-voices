@@ -1,32 +1,116 @@
 {
-  "chantal_f": {
-    "description": "Loud, cheeky Berlin-Kiez teen girl (Fack ju Göhte Chantal energy)",
-    "instruct": "Loud, cheeky young German teenage girl from Berlin-Neukölln with strong Kiezdeutsch street slang attitude, high expressive energy, sassy bratty tone, fast punchy delivery with dramatic upward inflections and attitude, talking on a schoolyard",
-    "ref_text": "Ey Digga, heul mal leise, ich schwör! Was guckst du so dumm, Bruder? Ich bin komplett genervt, voll cringe hier auf dem Pausenhof!"
+  "tarik_sy_m": {
+    "description": "Syrian-German teen boy (15-17), energetic Levantine-accented German with modern 2026 slang",
+    "group": "syrian_youth",
+    "gender": "m",
+    "age_range": "15-17",
+    "exaggeration": 0.65,
+    "cfg_weight": 0.45,
+    "instruct": "Energetic Syrian-German teenage boy, 16 years old, speaking natural everyday German with a subtle warm Levantine Arabic accent and lively melody, confident friendly schoolyard cadence, expressive upbeat delivery, zero formal announcer tone",
+    "ref_text": "Wallah, das crazy! Checkst du, was hier auf dem Pausenhof abgeht? Yallah, Habibi, kein Stress, ich mach das schnell und dann direkt plus Aura!",
+    "recommended_ref_sources": [
+      "Mozilla Common Voice (de) — filter age=teens/twenties, Arabic accent",
+      "Mozilla Common Voice (ar) — young male native clip for Chatterbox cross-lingual cloning",
+      "HuggingFace: oddadmix/arabic-audio-collection-syrian-podcast (clean 6-10s young male Syrian clip)"
+    ]
   },
-  "zeki_m": {
-    "description": "Brash, street-smart Berlin-Kiez bro (Fack ju Göhte Zeki Müller energy)",
-    "instruct": "Brash, energetic young German man in his mid-20s with raw Berlin Kiezdeutsch street slang swagger, slightly raspy confident chest voice, fast punchy rhythmic cadence, loud cheeky attitude, zero formal announcer tone",
-    "ref_text": "Ey Digga, checkste nix oder was?! Chill mal deine Basis, ich schwör auf alles! Bruder muss los, mach hier keinen Stress auf dem Pausenhof!"
+  "layla_sy_f": {
+    "description": "Syrian-German teen girl (15-17), confident bilingual German-Levantine teen",
+    "group": "syrian_youth",
+    "gender": "f",
+    "age_range": "15-17",
+    "exaggeration": 0.65,
+    "cfg_weight": 0.45,
+    "instruct": "Confident, expressive Syrian-German teenage girl, 16 years old, speaking fast natural everyday German with a light Levantine Arabic accent, witty cheeky schoolyard energy, warm bright tone, lively conversational rhythm",
+    "ref_text": "Habibti, khalas jetzt! Das ist komplett Ragebait, ich schwör! Checkst du nicht, dass der ganze Klassenchat schon wieder am Eskalieren ist?",
+    "recommended_ref_sources": [
+      "Mozilla Common Voice (de) — filter age=teens/twenties, Arabic accent",
+      "Mozilla Common Voice (ar) — young female native clip for Chatterbox cross-lingual cloning",
+      "HuggingFace: oddadmix/arabic-audio-collection-syrian-podcast (clean 6-10s young female Syrian clip)"
+    ]
   },
-  "ayla_f": {
-    "description": "Feisty, sarcastic Berlin-Kiez street girl",
-    "instruct": "Feisty, sarcastic young German woman in her early 20s speaking casual Berlin Kiezdeutsch slang, cool slightly husky street-smart voice, sharp punchy delivery with eye-rolling attitude and lively urban prosody",
-    "ref_text": "Alter, das ist komplett lost! Gönn dir mal ein bisschen Ruhe, Keule. Ohne Chaos läuft hier eh gar nichts, ich schwör dir!"
+  "danylo_ua_m": {
+    "description": "Ukrainian-German teen boy (15-17), light Ukrainian/Slavic-accented German, gaming/IT vibe",
+    "group": "ukrainian_youth",
+    "gender": "m",
+    "age_range": "15-17",
+    "exaggeration": 0.55,
+    "cfg_weight": 0.45,
+    "instruct": "Relaxed, clever Ukrainian-German teenage boy, 16 years old, speaking clear everyday German with a light Ukrainian accent, gently tapped R sounds and crisp vowels, dry gaming and IT-club humor, casual schoolyard pacing",
+    "ref_text": "Bro, davai, mach kein Stress! Das WLAN ist schon wieder tot, minus hundert Aura. Normalno, ich fix das gleich oder frag kurz ChatGPT.",
+    "recommended_ref_sources": [
+      "Mozilla Common Voice (de) — filter age=teens/twenties, Ukrainian/Russian accent",
+      "HuggingFace: patriotyk/HolosTTS (open-source multi-speaker Ukrainian TTS dataset)",
+      "HuggingFace: google/fleurs (uk_ua split, clean 6-10s young male clip)"
+    ]
   },
-  "mert_m": {
-    "description": "Hyped, chaotic Kiezdeutsch teen bro",
-    "instruct": "Loud, hyped-up young German teenage boy from Berlin with energetic Kiezdeutsch street slang cadence, fast animated delivery, cocky excited tone, exaggerated urban emphasis and playful street energy",
-    "ref_text": "Sheesh, Ehrenmann! Voll wild hier, Digga! Mach kein Auge, ich hab das alles im Griff, safe ein Prank, läuft bei mir!"
+  "sofia_ua_f": {
+    "description": "Ukrainian-German teen girl (15-17), clear sarcastic Ukrainian-accented German",
+    "group": "ukrainian_youth",
+    "gender": "f",
+    "age_range": "15-17",
+    "exaggeration": 0.58,
+    "cfg_weight": 0.45,
+    "instruct": "Smart, slightly sarcastic Ukrainian-German teenage girl, 16 years old, speaking crisp everyday German with a subtle Ukrainian accent and clear melody, playful artistic prankster attitude, natural schoolyard timing",
+    "ref_text": "Blin, das crazy! Schere, ich war's wirklich nicht. Alle machen hier auf wichtig, aber ohne Kaffee überlebt niemand diese Doppelstunde Mathe.",
+    "recommended_ref_sources": [
+      "Mozilla Common Voice (de) — filter age=teens/twenties, Ukrainian/Russian accent",
+      "HuggingFace: patriotyk/HolosTTS (open-source multi-speaker Ukrainian TTS dataset)",
+      "HuggingFace: google/fleurs (uk_ua split, clean 6-10s young female clip)"
+    ]
+  },
+  "jonas_de_m": {
+    "description": "Local German teen boy (15-17), contemporary 2026 schoolyard slang",
+    "group": "german_youth",
+    "gender": "m",
+    "age_range": "15-17",
+    "exaggeration": 0.55,
+    "cfg_weight": 0.50,
+    "instruct": "Casual German teenage boy, 16 years old, speaking natural contemporary 2026 schoolyard German with zero TV-announcer tone, slightly dry amused cadence, laid-back gaming-era rhythm",
+    "ref_text": "Bro, komplett Peak heute! Erst Ragebait im Klassenchat, dann fast Crashout vor dem Kiosk. Checkst du, was hier überhaupt abgeht?",
+    "recommended_ref_sources": [
+      "Mozilla Common Voice (de) — filter age=teens, Germany",
+      "BAS RVG-J (German juvenile speech corpus, CLARIN research access)"
+    ]
+  },
+  "mia_de_f": {
+    "description": "Local German teen girl (15-17), contemporary TikTok-DE schoolyard tone",
+    "group": "german_youth",
+    "gender": "f",
+    "age_range": "15-17",
+    "exaggeration": 0.60,
+    "cfg_weight": 0.50,
+    "instruct": "Lively German teenage girl, 16 years old, speaking natural contemporary German schoolyard slang, bright expressive tone, fast witty TikTok-era cadence with playful sarcasm",
+    "ref_text": "Das crazy! Meine Aura ist gerade komplett im Keller, aber wenigstens gibt's gleich Pause. Wer jetzt noch nervt, kassiert sofort Mute.",
+    "recommended_ref_sources": [
+      "Mozilla Common Voice (de) — filter age=teens, Germany",
+      "BAS RVG-J (German juvenile speech corpus, CLARIN research access)"
+    ]
   },
   "lehrerin_f": {
-    "description": "Exasperated German schoolteacher (Frau Schnabelstedt energy)",
-    "instruct": "Exasperated, slightly frantic German female school teacher in her 30s trying to keep order on a chaotic schoolyard, sharp articulate voice with rising stress and dramatic pedagogical indignation",
-    "ref_text": "Jetzt reicht es aber! Ruhe auf dem Pausenhof, alle hinsetzen! Heute lernen wir endlich Respekt und Teamarbeit, sonst gibt es Nachsitzen!"
+    "description": "Exasperated German schoolteacher (30s) dealing with phones and ChatGPT homework",
+    "group": "staff",
+    "gender": "f",
+    "age_range": "30-40",
+    "exaggeration": 0.55,
+    "cfg_weight": 0.50,
+    "instruct": "Exasperated, slightly frantic German female school teacher in her 30s trying to keep order on a chaotic schoolyard, sharp articulate voice with rising stress and comedic pedagogical indignation",
+    "ref_text": "Handys weg, sofort! Wir schreiben heute ohne ChatGPT und ohne KI! Wenn jetzt noch jemand im Unterricht Ragebait spielt, gibt es Nachsitzen!",
+    "recommended_ref_sources": [
+      "Mozilla Common Voice (de) — filter age=thirties, female, Germany"
+    ]
   },
   "direktor_m": {
-    "description": "Fed-up booming German school principal / supervisor",
-    "instruct": "Exasperated, booming German male school principal in his late 40s making an urgent schoolyard announcement, authoritative gravelly voice full of fed-up annoyance and strict energy",
-    "ref_text": "Achtung, eine Durchsage! Wer von euch Vollpfosten hat schon wieder den Chemieraum vernebelt? Das gibt sofort Elternsprechtag und Nachsitzen!"
+    "description": "Fed-up booming German school principal (40s-50s) making PA announcements",
+    "group": "staff",
+    "gender": "m",
+    "age_range": "45-55",
+    "exaggeration": 0.50,
+    "cfg_weight": 0.50,
+    "instruct": "Exasperated, booming German male school principal in his late 40s making an urgent school PA announcement, authoritative gravelly voice full of fed-up annoyance and strict comedic energy",
+    "ref_text": "Achtung, eine Durchsage! Das Schul-WLAN ist überlastet und der Chemieraum raucht schon wieder! Das gibt sofort Elternsprechtag!",
+    "recommended_ref_sources": [
+      "Mozilla Common Voice (de) — filter age=forties/fifties, male, Germany"
+    ]
   }
 }

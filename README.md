@@ -1,43 +1,80 @@
-# MC AI Sandbox German Voices (F5-TTS German Zero-Shot Cloning)
+# MC AI Sandbox German Voices (2026 Multilingual Youth Voice Pack)
 
-Local German zero-shot voice cloning pipeline for the **MC AI Sandbox** Minecraft 26.4.1 3D positional voice resource pack, featuring expressive **Kiezdeutsch / Fack ju Göhte**-style character voices instead of generic TTS.
+Local German zero-shot voice cloning pipeline for the **MC AI Sandbox** Minecraft 26.4.1 3D positional voice resource pack, reflecting a contemporary **2026 German schoolyard** (~67% Syrian-German and Ukrainian-German student personas, plus local German teens and school staff).
 
-## Architecture
+## Personas (`config/personas.json`)
 
-1. **Kiezdeutsch Character Reference Voices (`refs/`)**
-   - 6 distinct schoolyard personas (`chantal_f`, `zeki_m`, `ayla_f`, `mert_m`, `lehrerin_f`, `direktor_m`) defined in [`config/personas.json`](config/personas.json).
-   - Generated locally on Apple Silicon via `Qwen3-TTS-12Hz-1.7B-VoiceDesign-8bit` (`mlx-audio`), or drop in your own 6–12 second `.wav` + `.txt` reference clips in `refs/` to clone any voice!
-2. **Zero-Shot German Voice Cloning (`scripts/generate_voices.py`)**
-   - Uses [`aihpi/F5-TTS-German`](https://huggingface.co/aihpi/F5-TTS-German) (`F5TTS_Base/model_420000.safetensors`, trained on Emilia_DE + Common Voice) via `f5-tts` on local GPU (`mps` / `cuda` / `cpu`), with optional `--model hvoss` (`hvoss-techfak/F5-TTS-German`).
-   - Synthesizes all 52 lines in [`config/lines.json`](config/lines.json) into 24 kHz mono OGG Vorbis clips under `assets/mc_ai_sandbox/sounds/chaos/`.
-3. **Minecraft Resource Pack Builder (`scripts/build_pack.py`)**
-   - Generates `pack.mcmeta` (`min_format: 104`, `max_format: 104`), `assets/mc_ai_sandbox/sounds.json` (3D positional attenuation distance 36), and packages `dist/chaos-voice-pack.zip` with SHA1/SHA256 checksums.
+8 distinct personas used across **94 voice clips** in [`config/lines.json`](config/lines.json) (48 persona-aware theme clips + 16 per-persona reactions + 26 exact `FALLBACK_EXCHANGES` lines + 4 PA announcements):
+
+| Persona ID | Group | Description |
+|---|---|---|
+| `tarik_sy_m` | `syrian_youth` | Syrian-German teen boy (15–17), Levantine-accented German + 2026 slang |
+| `layla_sy_f` | `syrian_youth` | Syrian-German teen girl (15–17), expressive bilingual German-Levantine cadence |
+| `danylo_ua_m` | `ukrainian_youth` | Ukrainian-German teen boy (15–17), light Ukrainian accent, gaming/IT vibe |
+| `sofia_ua_f` | `ukrainian_youth` | Ukrainian-German teen girl (15–17), clear sarcastic Ukrainian-accented German |
+| `jonas_de_m` | `german_youth` | Local German teen boy (15–17), contemporary 2026 schoolyard slang |
+| `mia_de_f` | `german_youth` | Local German teen girl (15–17), contemporary TikTok-DE schoolyard tone |
+| `lehrerin_f` | `staff` | Exasperated German teacher (30s) — phone bans, ChatGPT homework |
+| `direktor_m` | `staff` | Fed-up booming German principal (40s–50s) — PA announcements, WLAN, chemistry smoke |
+
+Inspect all personas and current reference file status:
+
+```bash
+uv run python scripts/generate_refs.py --list
+```
+
+## Recommended Open Speech Datasets for Reference Clips (`refs/`)
+
+Because `Qwen3-TTS-VoiceDesign` does not natively cover Arabic or Ukrainian, and `F5-TTS-German` can neutralize L2 accents, dropping **clean 6–12 s mono `.wav` clips** from real speakers gives far more authentic results with **Chatterbox Multilingual**:
+
+- **Syrian / Levantine Arabic youth (`tarik_sy_m`, `layla_sy_f`):**
+  - [Mozilla Common Voice](https://commonvoice.mozilla.org/) (`de` filtered by Arabic accent, or `ar` young speakers for cross-lingual cloning)
+  - Hugging Face: `oddadmix/arabic-audio-collection-syrian-podcast` (~116 h Syrian Arabic speech)
+  - Hugging Face: `SpeechDataAI/levantine-arabic-conversational-speech`
+- **Ukrainian youth (`danylo_ua_m`, `sofia_ua_f`):**
+  - [Mozilla Common Voice](https://commonvoice.mozilla.org/) (`de` filtered by Ukrainian/Russian accent, or `uk` young speakers)
+  - Hugging Face: `patriotyk/HolosTTS` (open-source multi-speaker Ukrainian TTS dataset)
+  - Hugging Face: `google/fleurs` (`uk_ua` split)
+- **Local German youth & staff (`jonas_de_m`, `mia_de_f`, `lehrerin_f`, `direktor_m`):**
+  - [Mozilla Common Voice](https://commonvoice.mozilla.org/) (`de`, filtered by age bracket)
+  - [BAS — RVG-J](https://www.bas.uni-muenchen.de/Bas/) (German juvenile speech corpus, CLARIN research access)
+
+## Voice Cloning Backends (`scripts/generate_voices.py`)
+
+1. **Chatterbox Multilingual (`--engine chatterbox`, recommended for authentic accents):**
+   - Uses `resemble-ai/chatterbox` (MIT license) with native German (`de`), Arabic (`ar`), and Russian (`ru`) support and **cross-lingual zero-shot cloning**.
+   - Requires **only `refs/<persona>.wav`** (no `.txt` transcript needed!), so you can feed real Syrian Arabic or Ukrainian speaker clips and generate natural German lines with subtle accent color and per-persona `exaggeration` / `cfg_weight`.
+2. **F5-TTS German (`--engine f5`, default):**
+   - Uses [`aihpi/F5-TTS-German`](https://huggingface.co/aihpi/F5-TTS-German) (or `--model hvoss`).
+   - Requires both `refs/<persona>.wav` and exact German transcript `refs/<persona>.txt`.
 
 ## Quick Start (Local)
 
-Requires [`uv`](https://docs.astral.sh/uv/) (Python 3.12 and a bundled `ffmpeg` via `imageio-ffmpeg` are handled automatically).
+Requires [`uv`](https://docs.astral.sh/uv/) (Python 3.12).
 
 ```bash
-# 1. Install dependencies
+# 1. Install base dependencies (or add `--extra chatterbox` for cross-lingual accent cloning)
 uv sync --python 3.12
+uv sync --python 3.12 --extra chatterbox
 
-# 2. (Optional) Regenerate Kiezdeutsch reference voices in refs/ via Qwen3-TTS MLX
+# 2. Check persona roster & ref files
+uv run python scripts/generate_refs.py --list
+
+# 3. (Optional) Generate missing German ref clips via Qwen3-TTS MLX (Apple Silicon)
 uv run python scripts/generate_refs.py --overwrite
 
-# 3. Clone all 52 voice clips locally with F5-TTS German
-uv run python scripts/generate_voices.py --overwrite
+# 4a. Recommended: Clone all 94 lines with Chatterbox Multilingual (cross-lingual accents)
+uv run python scripts/generate_voices.py --engine chatterbox --overwrite
 
-#    Or regenerate specific lines / switch German checkpoint:
-uv run python scripts/generate_voices.py --only ex_0_a ex_0_b --overwrite
-uv run python scripts/generate_voices.py --model hvoss --overwrite
+# 4b. Or clone with F5-TTS German (default)
+uv run python scripts/generate_voices.py --engine f5 --overwrite
 
-# 4. Package the Minecraft 26.4.1 resource pack zip + SHA1
-uv run python scripts/build_pack.py --version v3
+# 5. Package the Minecraft 26.4.1 resource pack zip + legacy aliases + SHA1
+uv run python scripts/build_pack.py --version v4
 ```
 
-## Customizing Voices
+## Publishing `v4` to `mc-ai-sandbox`
 
-To clone your own voice (or any custom Kiezdeutsch speaker):
-1. Replace `refs/<persona>.wav` with a clean 6–12 second mono recording.
-2. Put the exact German transcript in `refs/<persona>.txt`.
-3. Re-run `uv run python scripts/generate_voices.py --overwrite && uv run python scripts/build_pack.py`.
+1. Upload `dist/chaos-voice-pack.zip` to a new GitHub Release tag `v4` on `abr3du/mc-ai-sandbox-voices`.
+2. Copy the printed `url`, `sha1`, and `persona_keys=true` block into `mc-ai-sandbox/src/main/resources/chaos_voice_pack.properties`.
+3. Note: `build_pack.py` also generates backward-compatible `chaos.<theme>_f/_m` and `chaos.react_f/_m_*` aliases in `sounds.json`, so older mod versions continue working with the `v4` pack.
