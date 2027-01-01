@@ -70,11 +70,11 @@ uv run python scripts/generate_voices.py --engine chatterbox --overwrite
 uv run python scripts/generate_voices.py --engine f5 --overwrite
 
 # 5. Package the Minecraft 26.4.1 resource pack zip + legacy aliases + SHA1
-uv run python scripts/build_pack.py --version v4
+uv run python scripts/build_pack.py --version v5
 ```
 
-## Publishing `v4` to `mc-ai-sandbox`
+## Publishing `v5` to `mc-ai-sandbox`
 
-1. Upload `dist/chaos-voice-pack.zip` to a new GitHub Release tag `v4` on `abr3du/mc-ai-sandbox-voices`.
+1. Upload `dist/chaos-voice-pack.zip` to a fresh GitHub Release tag (use the same new tag with `--version`) on `abr3du/mc-ai-sandbox-voices`.
 2. Copy the printed `url`, `sha1`, and `persona_keys=true` block into `mc-ai-sandbox/src/main/resources/chaos_voice_pack.properties`.
-3. Note: `build_pack.py` also generates backward-compatible `chaos.<theme>_f/_m` and `chaos.react_f/_m_*` aliases in `sounds.json`, so older mod versions continue working with the `v4` pack.
+3. Note: `build_pack.py` also generates backward-compatible `chaos.<theme>_f/_m` and `chaos.react_f/_m_*` aliases in `sounds.json`, so older mod versions continue working with the `v5` pack.

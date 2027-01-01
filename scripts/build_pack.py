@@ -67,7 +67,7 @@ def build_legacy_aliases(lines: dict, attenuation: int) -> dict:
 
 def main() -> int:
     parser = argparse.ArgumentParser(description="Build Minecraft chaos-voice-pack.zip")
-    parser.add_argument("--version", default="v4", help="Pack version label (default: v4)")
+    parser.add_argument("--version", default="v5", help="Pack version label (default: v5)")
     parser.add_argument("--attenuation", type=int, default=36, help="3D positional attenuation distance")
     parser.add_argument("--output", default=str(DIST_DIR / "chaos-voice-pack.zip"), help="Output zip path")
     args = parser.parse_args()
@@ -109,12 +109,15 @@ def main() -> int:
     out_zip = Path(args.output)
     out_zip.parent.mkdir(parents=True, exist_ok=True)
 
-    with zipfile.ZipFile(out_zip, "w", compression=zipfile.ZIP_DEFLATED) as zf:
-        zf.write(ROOT / "pack.mcmeta", "pack.mcmeta")
-        zf.write(ASSETS_DIR / "sounds.json", "assets/mc_ai_sandbox/sounds.json")
-        for key in lines:
-            ogg_path = SOUNDS_DIR / f"{key}.ogg"
-            zf.write(ogg_path, f"assets/mc_ai_sandbox/sounds/chaos/{key}.ogg")
+    # Keep local timestamps and file permissions out of the resource pack checksum.
+    with zipfile.ZipFile(out_zip, "w") as zf:
+        files = [ROOT / "pack.mcmeta", ASSETS_DIR / "sounds.json"]
+        files.extend(SOUNDS_DIR / f"{key}.ogg" for key in lines)
+        for path in files:
+            entry = zipfile.ZipInfo(path.relative_to(ROOT).as_posix())
+            entry.create_system = 3
+            entry.external_attr = 0o100644 << 16
+            zf.writestr(entry, path.read_bytes(), compress_type=zipfile.ZIP_DEFLATED)
 
     data = out_zip.read_bytes()
     sha1 = hashlib.sha1(data).hexdigest()
